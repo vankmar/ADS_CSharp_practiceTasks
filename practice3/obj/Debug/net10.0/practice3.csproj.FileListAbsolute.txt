@@ -1,0 +1,15 @@
+C:\Users\marin\source\repos\practiceTasks\practice3\bin\Debug\net10.0\practice3.exe
+C:\Users\marin\source\repos\practiceTasks\practice3\bin\Debug\net10.0\practice3.deps.json
+C:\Users\marin\source\repos\practiceTasks\practice3\bin\Debug\net10.0\practice3.runtimeconfig.json
+C:\Users\marin\source\repos\practiceTasks\practice3\bin\Debug\net10.0\practice3.dll
+C:\Users\marin\source\repos\practiceTasks\practice3\bin\Debug\net10.0\practice3.pdb
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.AssemblyInfoInputs.cache
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.AssemblyInfo.cs
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.csproj.CoreCompileInputs.cache
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.sourcelink.json
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.dll
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\refint\practice3.dll
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.pdb
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\practice3.genruntimeconfig.cache
+C:\Users\marin\source\repos\practiceTasks\practice3\obj\Debug\net10.0\ref\practice3.dll
